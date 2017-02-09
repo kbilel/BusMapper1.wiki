@@ -1,7 +1,7 @@
 Features:
-1 Customer Profile Management
-2 Visualization of the bus station network of the RATP throughout France
- Simulation of a real tourist visit in 3d on a line
+* Customer Profile Management
++ Visualization of the bus station network of the RATP throughout France
+- Simulation of a real tourist visit in 3d on a line
  Plotting the shortest path to a station
  Consultation of daily schedules
  Chat with other users by chat
