@@ -11,4 +11,4 @@ Features:
 + Notification by push mode
 + Notification by SMS mode
 + Generation of statistics and reporting of users
-+Send notifications
++ Send notifications Email/Sms/Push
